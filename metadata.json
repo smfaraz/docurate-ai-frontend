@@ -1,0 +1,5 @@
+{
+  "name": "DocurateAI",
+  "description": "An intelligent system that uses LLMs to process natural language queries and retrieve/analyze information from large unstructured documents. It provides structured, justified decisions based on the document content. Read less, know more.",
+  "requestFramePermissions": []
+}

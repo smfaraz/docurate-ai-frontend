@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+pypdf
+pinecone
+google-generativeai
+python-docx
+sqlalchemy
+psycopg2-binary
+langchain-text-splitters
+pdf2image
+Pillow 
